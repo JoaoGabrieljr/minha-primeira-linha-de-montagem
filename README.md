@@ -1,0 +1,1 @@
+[![Linha de Montagem Matrix](https://github.com/JoaoGabrieljr/minha-primeira-linha-de-montagem/actions/workflows/linha-de-montagem.yml/badge.svg)](https://github.com/JoaoGabrieljr/minha-primeira-linha-de-montagem/actions/workflows/linha-de-montagem.yml)
